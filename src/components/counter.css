@@ -1,0 +1,55 @@
+.app-bg {
+  background-color: #0f172a;
+  color: #fff;
+}
+
+.counter-card {
+  background: #1e293b;
+  border: 2px solid rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+ 
+}
+
+.app-title {
+  color: #00f5ff;
+  text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;
+}
+
+.text-glow {
+  color: #00f5ff;
+  text-shadow: 0 0 15px #00f5ff, 0 0 30px #00f5ff;
+}
+
+.app-btn{
+  background-color:#0d878b;
+}
+
+
+
+.neon-btn {
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(10, 187, 187, 0.463);
+  transition: all 0.3s ease-in-out;
+  color: white;
+}
+
+.neon-btn:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+  transform: scale(1.05);
+  color: white;
+}
+
+.neon-input {
+  background: #0f172a;
+  border: 2px solid #00f5ff;
+  color: #fff;
+  border-radius: 20px;
+  padding: 10px;
+  outline: none;
+  box-shadow: 0 0 10px #00f5ff;
+}
+
+.neon-input::placeholder {
+  color: white
+}
